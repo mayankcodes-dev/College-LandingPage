@@ -85,7 +85,7 @@ college-landing/
 
 ```bash
 # 1. Clone
-git clone https://github.com/coderMayank69/College-LandingPage.git
+git clone https://github.com/mayankcodes-dev/College-LandingPage.git
 cd College-LandingPage
 
 # 2. Install dependencies
